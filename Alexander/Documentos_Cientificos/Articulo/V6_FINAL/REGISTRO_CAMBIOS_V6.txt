@@ -1,0 +1,14 @@
+BATADAL V6 — Cierre académico (03/12/2026)
+Base: artículo y suplemento de la corrida del 27/11/2026, ZIP BATADAL_PROYECTO_REPRODUCIBLE(1).zip.
+1. Introducción y metodología 2.1–2.14 conservadas en texto y contenido matemático.
+2. 221 objetos matemáticos existentes conservados; 3 adicionales por duplicación de cabeceras, total 224.
+3. Tablas 3a/3b, 4a/4b, cuadros 5a/5b, tablas 6a/6b, S6a/S6b y S7a/S7b separan originales de exploratorios. Redondeos calculados desde CSV sin cambiar resultados.
+4. Resumen, discusión y conclusiones precisan alcance post-test y equivalencia de PCA/SVD.
+5. Se añadió afiliación académica UCE y se mantuvo la bibliografía original; confirmar metadatos de autoría antes de publicación.
+6. Bitácora y concordancia documentan ejecución real previa: 37/37, 46/46, 430/430 MD5. No se reejecutó R en este entorno.
+7. Matriz de 28 observaciones con páginas y evidencias; informe del director del 30/11/2026 adjunto.
+8. Revista objetivo sugerida Water (Q2 JCR / Q1 SJR 2025). V6 académica en español, no es la plantilla final oficial ni manuscrito inglés listo para enviar.
+9. Integración del expediente completo V6: se conserva el proyecto recibido del tutor como base, con los 37 scripts, datos, modelos, resultados y registros originales sin cambios. Se sustituyen los tres Word V5 por los seis Word V6 y se adjunta el informe del director.
+10. Las evidencias numéricas de la entrega documental V6 ya se encuentran en Configuracion, Resultados y REGISTRO_EJECUCION.txt: no se duplican.
+11. La corrida del 27/11/2026 se mantiene como evidencia histórica. Su manifiesto original (430 entradas) se conserva íntegro en Configuracion/Verificacion/Manifiestos_historicos/20261127_MANIFIESTO_CORRIDA_FINAL_MD5.csv. Al recibir el ZIP base, las 22 discrepancias con ese manifiesto correspondían exclusivamente a documentación científica retirada o renombrada; las restantes 408 entradas coincidían íntegramente.
+12. Resultados/Reportes/MANIFIESTO_CORRIDA_FINAL_MD5.csv se actualiza para reflejar la composición documental V6, no una nueva ejecución de R. El manifiesto del Paso 23 y los demás informes de la ejecución original conservan su condición histórica. Se verifican las huellas y los tamaños del expediente integrado sin alterar los resultados estadísticos. No se ha reejecutado R en esta integración.
