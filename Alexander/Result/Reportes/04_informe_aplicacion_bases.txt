@@ -1,0 +1,14 @@
+BATADAL | PASO 04: APLICACION CONGELADA DE BASES
+Fecha: 2026-11-27 21:38:16.012419
+Todos los metodos y parametros se seleccionaron con 255 dias de entrenamiento.
+Calibracion, dataset04 y test recibieron la MISMA transformacion fija.
+Cada matriz: filas=dias, 24 columnas=horas; sin transposicion.
+28 continuas con B-splines/Fourier; 8 binarias sin suavizado; 7 constantes excluidas.
+36 variables elegibles para futura MFPCA global.
+RMSE de representacion != estadistico SPE de MFPCA.
+NO se eligieron nuevos hiperparametros, no se usaron etiquetas, no hay alarmas.
+Filas con valores no binarios (en binarias): 0
+Combinaciones grupo-senal con constantes cambiadas fuera de training: 3
+Tablas: Resultados/Tablas/04_*.csv
+Objetos: Datos/Procesados/04_*.rds
+SIGUIENTE: Paso 05, pesos y MFPCA utilizando exclusivamente entrenamiento.

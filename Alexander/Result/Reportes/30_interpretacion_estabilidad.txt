@@ -1,0 +1,3 @@
+Pesos comunes del train completo; centrado interno de cada bloque solo para diagnostico.
+Distancia Frobenius de proyectores y norma operador son invariantes a signos y rotaciones internas.
+Calibracion no participa en ajuste original; su subespacio se calcula solo para diagnostico. No demuestra estacionariedad.

@@ -1,0 +1,43 @@
+BATADAL | PASO 11 | PCA CONVENCIONAL DE REFERENCIA
+Fecha de ejecucion: 2026-11-27 21:38:18.473792
+Continuidad 00-10 comprobada mediante metadatos y huellas digitales.
+Datos crudos del Paso 02: dias por filas, 24 horas por columnas.
+28 senales continuas: media, SD muestral, minimo, maximo diarios.
+8 binarias: proporcion de horas en estado 1 y numero de transiciones.
+7 constantes en training excluidas de ambos enfoques principales.
+Caracteristicas totales: 128
+Caracteristicas activas: 121
+Caracteristicas constantes eliminadas: 7
+PCA retenida K: 25
+Varianza acumulada: 90.1201 %
+Se utilizo la misma particion: train 255 / cal 110 / test 87.
+La calibracion de PCA usa el estadistico de orden 106 de 110 (alpha=0.05).
+Se guardaron modelo y reglas ANTES de leer test o etiquetas de ataque.
+Comparacion primaria PREFIJADA: MFPCA-SPE versus PCA-SPE.
+PCA-T2 y PCA-M son comparaciones secundarias; no escoger por test.
+PCA-M = max de 2 scores escalados por IQR de training;
+MFPCA-M = max de 3 scores e incluye FM; NO son combinaciones identicas.
+Matrices de confusion y AUC/AP se calculan SOLO de las 87 etiquetas diarias.
+Las metricas de test son RETROSPECTIVAS Y NO CIEGAS.
+No hay alarmas horarias, busqueda de sensor causal ni generalizacion demostrada.
+P10: sensibilidad exploratoria posterior prevista en Paso 12; no modifica comparacion original.
+PENDIENTE: variabilidad de estimaciones, autocorrelacion y posibles cambios de regimen.
+No se sobrescribio ningun archivo del Paso 00 al Paso 10.
+
+RESULTADO PCA TEST:
+         metodo n_dias TP FP TN FN sensibilidad especificidad
+         PCA_T2     87 17 12 51  7    0.7083333     0.8095238
+        PCA_SPE     87 24 63  0  0    1.0000000     0.0000000
+ PCA_M_conjunto     87 24 63  0  0    1.0000000     0.0000000
+ precision        F1   ROC_AUC Average_Precision
+ 0.5862069 0.6415094 0.7777778         0.7736344
+ 0.2758621 0.4324324 0.8756614         0.8568309
+ 0.2758621 0.4324324 0.8756614         0.8568309
+
+COMPARACION PRINCIPAL:
+    metodo n_dias TP FP TN FN sensibilidad especificidad
+ MFPCA_SPE     87 21  6 57  3        0.875     0.9047619
+   PCA_SPE     87 24 63  0  0        1.000     0.0000000
+ precision        F1   ROC_AUC Average_Precision
+ 0.7777778 0.8235294 0.9140212         0.7915255
+ 0.2758621 0.4324324 0.8756614         0.8568309

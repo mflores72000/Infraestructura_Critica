@@ -1,0 +1,21 @@
+BATADAL | PASO 05 - MFPCA GLOBAL DISCRETIZADA
+Fecha de ejecucion: 2026-11-27 21:38:16.445905
+FUENTES: 00/02/04. Solo 04_matrices_representadas_entrenamiento.rds.
+Una fila = un dia; 36 senales variables x 24 horas = 864 columnas.
+Las 7 senales constantes permanecen EXCLUIDAS; sin cuarta alarma.
+B-splines/Fourier ya fijadas por el Paso 03; sin reajustarlas.
+MEDIAS, ESCALAS, PESOS, COMPONENTES: calculados SOLO en 255 dias de training.
+Ponderacion por inversa raiz de variabilidad funcional integrada.
+No se lee calibracion, dataset04, test ni ATT_FLAG.
+Seleccion de K: primer K que alcanza objetivo de varianza, con maximo fijado.
+Si Kmax no alcanza objetivo, se retiene Kmax y se declara NO alcanzado.
+K seleccionado: 29
+Proporcion explicada: 0.900544
+Objetivo alcanzado: TRUE
+Varianzas integradas min/max: 3.6708e-05 / 1571.9
+IMPORTANTE: RMSE representacion (Paso 04) != SPE de la MFPCA.
+Diagnosticos de estabilidad temporal descriptivos, dentro de entrenamiento.
+Sensibilidad a ponderacion y exclusion de binarias: experimentos posteriores
+que no seleccionaran hiperparametros con test.
+SALIDAS: Modelos/05_modelo_MFPCA_global.rds, Resultados/Tablas/05_*.csv
+SIGUIENTE: Paso 06, proyectar SIN REAJUSTE a calibracion/dataset04/test.

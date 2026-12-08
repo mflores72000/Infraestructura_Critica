@@ -1,0 +1,10 @@
+BATADAL | PASO 09 | ETIQUETAS OFICIALES TEST
+Fuente: Taormina et al. (2018), Tabla 3, episodios 8-14.
+https://purehost.bath.ac.uk/ws/portalfiles/portal/184221771/BATADALmanuscript1.pdf
+Regla: horas documentadas entre inicio y fin, ambos incluidos.
+Una etiqueta por dia; 24 horas observadas por dia.
+Test: 87 dias, 24 positivos, 63 negativos; siete episodios.
+Los intervalos horarios SOLO definen verdad de referencia; NO alarmas horarias.
+Test ya explorado historicamente: evaluacion retrospectiva no ciega.
+No se han recalculado scores, umbrales ni hiperparametros.
+Pendiente: sensibilidad de pesos Paso 05 respecto al articulo.

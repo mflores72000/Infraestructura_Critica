@@ -1,0 +1,13 @@
+BATADAL - AUDITORIA PASO 16
+Fecha:  2026-11-27 21:38:22.727824
+Todos los controles automaticos descritos se ejecutaron sin error.
+Evaluacion retrospectiva, NO ciega. No demuestra generalizacion prospectiva.
+Los resultados exploratorios post-test NO seleccionan un ganador predefinido.
+                   control estado
+          CSV e integridad     OK
+  Dias y bases funcionales     OK
+  Ponderaciones p10 05->12     OK
+           Test y duracion     OK
+        Bootstrap 75 filas     OK
+   Metricas retrospectivas     OK
+ Ablacion y profundidad FM     OK

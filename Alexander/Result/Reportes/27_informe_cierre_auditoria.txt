@@ -1,0 +1,102 @@
+BATADAL | CIERRE DE AUDITORIA SIN REAJUSTE
+Fecha: 2026-11-27 21:38:26.336761
+Los controles estructurales fueron satisfactorios.
+FM desde RDS concuerda con cifras publicadas; diferencias CSV compatibles con precision de exportacion.
+Diferencia maxima FM_RDS vs tabla: 0
+Las variantes posteriores a test son EXPLORATORIAS. No se ha probado validacion prospectiva.
+La cifra nominal de falsa alarma 5% NO es una garantia poblacional.
+Zona horaria oficial del dataset NO confirmada.
+
+                                       control
+                                      modelo_K
+                                 senales_MFPCA
+                              pesos_originales
+                      P10_politica_documentada
+                P10_diagnostico_pesos_training
+              P10_variante_exploratoria_paso12
+                            limites_congelados
+                                      bases_43
+                               familia_Bspline
+                               familia_Fourier
+                        familia_Escalonada_0_1
+              familia_Constante_excluida_MFPCA
+                               calibracion_110
+                                       test_87
+                             test_positivos_24
+                                test_horas_407
+                                SPE_indice_106
+                                 SPE_orden_106
+                                  metodos_seis
+                     concordancia_confusion_26
+                                   ventanas_94
+                                bootstrap_4000
+                             FM_RDS_disponible
+                        dataset04_13_positivos
+         concordancia_10_metricas_diarias_test
+             concordancia_11_metricas_PCA_test
+      concordancia_12_comparacion_sensibilidad
+           concordancia_08_umbrales_calibrados
+ concordancia_24_deteccion_positivos_dataset04
+                           FM_RDS_concordancia
+                                                                                                                                                                                                                                     resultado
+                                                                                                                                                                                                                                            29
+                                                                                                                                                                                                                                            36
+                                                                                                                                                                                                                          ORIGINAL_SIN_TRUNCAR
+ Modelo principal MFPCA: pesos originales SIN truncamiento P10. Sensibilidad al piso de varianza P10: Paso 12, variante MFPCA_V10 EXPLORATORIA posterior a la inspeccion del test. El Paso 12 no reajusta la calibracion original del Paso 08.
+                                                                                                                                                                                                                       36 senales; 4 afectadas
+                                                                                                                                                                                                                                       F1 0.84
+                                                                                                                                                                                                                                    255/110/29
+                                                                                                                                                                                                                                            43
+                                                                                                                                                                                                                                            18
+                                                                                                                                                                                                                                            10
+                                                                                                                                                                                                                                             8
+                                                                                                                                                                                                                                             7
+                                                                                                                                                                                                                                           110
+                                                                                                                                                                                                                                            87
+                                                                                                                                                                                                                                            24
+                                                                                                                                                                                                                                           407
+                                                                                                                                                                                                                                           106
+                                                                                                                                                                                                                              6.65802464294701
+                                                                                                                                                                                                                                             6
+                                                                                                                                                                                                                                             6
+                                                                                                                                                                                                                                            94
+                                                                                                                                                                                                                                          4000
+                                                                                                                                                                                                           0.477513227513228/0.268988045393981
+                                                                                                                                                                                     positivos conocidos; otros dias sin negativos verificados
+                                                                                                                                                                                                                 Coincide con corrida validada
+                                                                                                                                                                                                                 Coincide con corrida validada
+                                                                                                                                                                                                                 Coincide con corrida validada
+                                                                                                                                                                                                                 Coincide con corrida validada
+                                                                                                                                                                                                                 Coincide con corrida validada
+                                                                                                                                                                                                                                             0
+ estado
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK
+     OK

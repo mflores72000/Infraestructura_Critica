@@ -1,0 +1,6 @@
+Intervalos percentiles DESCRIPTIVOS, condicionados a detector y test observado, no IC con cobertura garantizada.
+Bloques moviles no circulares de 3, 7 y 14 dias; 4000 replicas por longitud, semillas 20261126/20261127.
+Sensibilidad/especificidad/precision/F1/ranking con denominadores validos; replicas indefinidas se cuentan, no se convierten en cero.
+Diferencias PCA cruda menos funcional: mismo indice de remuestreo para ambos brazos, no prueba confirmatoria.
+Remuestreo por siete episodios completos solo para sensibilidad positiva y cobertura. No estima especificidad ni F1.
+Cobertura 7/7 remuestreada puede ser degenerada; no evidencia certeza poblacional. Solo siete episodios y un test retrospectivo.

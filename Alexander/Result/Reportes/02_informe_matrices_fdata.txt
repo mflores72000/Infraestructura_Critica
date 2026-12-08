@@ -1,0 +1,17 @@
+BATADAL | PASO 02: MATRICES Y OBJETOS fdata CRUDOS
+Fecha: 2026-11-27 21:38:11.649894
+Filas = individuos/dias; columnas = h00,...,h23 por senal.
+Los tipos se clasifican exclusivamente con los 255 dias de entrenamiento.
+No hay suavizado, MFPCA, scores, umbrales ni evaluacion de test.
+ATT_FLAG no se almacena dentro de las matrices funcionales.
+
+DIMENSIONES:
+entrenamiento: 255 x 24 x 43 senales
+calibracion: 110 x 24 x 43 senales
+dataset04: 174 x 24 x 43 senales
+test: 87 x 24 x 43 senales
+
+TIPOS SEGUN ENTRENAMIENTO:
+binaria_variable_entrenamiento = 8
+constante_entrenamiento = 7
+continua_variable_entrenamiento = 28

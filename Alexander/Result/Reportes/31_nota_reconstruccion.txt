@@ -1,0 +1,3 @@
+NRMSE de Paso 03 (bases) no es el NRMSE residual del modelo. Aqui se exportan ambos por dia; denominador fijo: desviacion funcional de referencia.
+Tres falsos negativos analizados descriptivamente. Las contribuciones suman SPE, pero no identifican causalmente el ataque ni justifican excluir sensores usando test.
+No se modifican bases, pesos ni umbral.

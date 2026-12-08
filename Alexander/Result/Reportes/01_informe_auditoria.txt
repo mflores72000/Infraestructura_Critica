@@ -1,0 +1,10 @@
+BATADAL | PASO 01 | AUDITORIA DE ENTRADAS
+Fecha: 2026-11-27 21:38:09.408389
+Unidad: un dia completo con horas 00:00 a 23:00 por senal.
+Se conserva el texto horario original. UTC es solo una convencion de parseo.
+No hay entrenamiento, calibracion ni analisis supervisado en este paso.
+ATT_FLAG se inspecciona para auditoria, no se usa como predictor.
+Las ventanas oficiales de ataque de test aun requieren reconstruccion auditable.
+
+ALERTAS:
+Sin discrepancias con los conteos esperados.

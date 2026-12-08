@@ -1,0 +1,32 @@
+BATADAL V8 | PASO 21 - ESTABILIDAD MFPCA Y RECONSTRUCCION NORMAL
+La estructura y pesos principales no cambian y test NO interviene.
+Las evaluaciones con K vecinos son diagnosticos internos, NO nuevos ganadores.
+Un coseno minimo bajo indica inestabilidad al menos de una direccion.
+La reconstruccion en calibracion se evalua con modelo/escala fijados en entrenamiento.
+
+  K coseno_medio coseno_minimo coseno_maximo n_componentes
+ 24    0.8109050    0.09307472     0.9966619            24
+ 25    0.8105880    0.07439426     0.9967272            25
+ 29    0.8084407    0.02046941     0.9969629            29
+ 33    0.8248041    0.03065751     0.9970689            33
+ 34    0.8235180    0.01371438     0.9972293            34
+                                                     nota
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+
+  K varianza_acumulada_entrenamiento SPE_medio_train
+ 24                        0.8710545        4.623832
+ 25                        0.8775493        4.390937
+ 29                        0.9005445        3.566358
+ 33                        0.9179828        2.941040
+ 34                        0.9218114        2.803753
+ SPE_medio_cal razon_cal_train uso_test ajusta_umbrales
+      5.434245        1.175269    FALSE           FALSE
+      5.201530        1.184606    FALSE           FALSE
+      4.393824        1.232020    FALSE           FALSE
+      3.865182        1.314223    FALSE           FALSE
+      3.685590        1.314520    FALSE           FALSE
+La reconstruccion de bases (Paso 03) es diferente de la residual MFPCA (Paso 21).

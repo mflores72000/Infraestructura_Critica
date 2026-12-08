@@ -1,0 +1,54 @@
+BATADAL | PASO 13 - ROBUSTEZ TEMPORAL / POST-TEST
+Ejecucion: 2026-11-27 21:38:21.440515
+Mismo test: 87 dias, 24 positivos, 63 negativos, 7 episodios.
+Todos los scores y umbrales vienen de los Pasos 08, 11 y 12.
+Se reproducen exactamente las metricas de los Pasos 10, 11 y 12.
+Bootstrap circular pareado: seed= 20261110  B= 1500  bloques= 3,7,14
+Los percentiles no son una validacion ciega ni garantizan cobertura al 95%.
+Dependencia, cambio de regimen y 7 episodios limitan inferencia.
+No elegir variante con el test. Variantes de Paso 12 son post-test.
+PCA_2DEC altera TODAS las 28 senales continuas, no solo P_J280.
+Comparar PCA_2DEC y MFPCA_V10 cambia A LA VEZ representacion y preprocesado.
+Se recomienda estudio adicional con test externo o regimen prospectivo.
+
+METRICAS EXACTAS:
+             metodo TP FP TN FN sensibilidad especificidad
+ MFPCA_ORIGINAL_SPE 21  6 57  3     0.875000      0.904762
+      MFPCA_V10_SPE 21  5 58  3     0.875000      0.920635
+            PCA_SPE 24 63  0  0     1.000000      0.000000
+       PCA_SD10_SPE 20  4 59  4     0.833333      0.936508
+       PCA_2DEC_SPE 20  2 61  4     0.833333      0.968254
+ precision       F1  ROC_AUC Average_Precision
+  0.777778 0.823529 0.914021          0.791526
+  0.807692 0.840000 0.911376          0.840911
+  0.275862 0.432432 0.875661          0.856831
+  0.833333 0.833333 0.899471          0.899297
+  0.909091 0.869565 0.906085          0.901211
+
+CALIBRACION:
+             metodo    umbral n_dias alarmas_calibracion
+ MFPCA_ORIGINAL_SPE  6.658025    110                   4
+      MFPCA_V10_SPE  6.193620    110                   4
+            PCA_SPE 25.059752    110                   4
+       PCA_SD10_SPE 22.984998    110                   4
+       PCA_2DEC_SPE 24.823174    110                   4
+ tasa_empirica
+    0.03636364
+    0.03636364
+    0.03636364
+    0.03636364
+    0.03636364
+
+CAMBIOS PAREADOS DE F1, L=7:
+           variante         referencia diferencia_observada
+      MFPCA_V10_SPE MFPCA_ORIGINAL_SPE            0.0164706
+       PCA_SD10_SPE      MFPCA_V10_SPE           -0.0066667
+       PCA_2DEC_SPE      MFPCA_V10_SPE            0.0295652
+       PCA_2DEC_SPE            PCA_SPE            0.4371328
+ MFPCA_ORIGINAL_SPE            PCA_SPE            0.3910970
+ percentil_2_5 percentil_97_5 replicas_validas
+      0.000000       0.060317             1500
+     -0.120880       0.091663             1500
+     -0.074876       0.129938             1500
+      0.283799       0.611837             1500
+      0.257743       0.539216             1500

@@ -1,0 +1,45 @@
+BATADAL | CONSOLIDACION FINAL DE RESULTADOS CIENTIFICOS
+Fecha: 2026-11-27 21:38:29.907679
+EXPERIMENTO PRINCIPAL: 255 entrenamiento / 110 calibracion / 87 test.
+MFPCA original sin piso P10, K=29; las variantes post-test son exploratorias.
+VALIDACION NORMAL SECUNDARIA: 200/80/85, todas las bases y modelo reestimados
+solo en 200 dias, sin observacion ni etiquetas del conjunto de ataques.
+NO reemplaza el protocolo original ni es evaluacion ciega de ataques.
+No reoptimizar segun test. No afirmar control nominal 5% garantizado.
+Tampoco afirmar equivalencia entre la validacion retrospectiva normal y externa.
+Diferenciar limites de dependencia/estabilidad de errores de software.
+Resultados secundarios para el articulo despues de una nueva auditoria.
+DATASET04: 13 dias positivos conocidos; restantes 161 NO son negativos verificados.
+El Paso 24 NO calcula FP, TN, F1 ni AUC para dataset04.
+Paso 25: sensibilidad de SPE con 94 ventanas y 4000 replicas por bloques.
+Matriz de cumplimiento: Resultados/Tablas/23_matriz_seguimiento_12_observaciones_tutor.csv
+
+ indicador n_ajuste n_calibracion n_verificacion  K   umbral
+       SPE      200            80             85 28  7.81449
+        T2      200            80             85 28 36.39712
+ indice_orden_umbral alarmas_cal alarmas_verificacion
+                  77           3                    3
+                  77           3                    5
+ tasa_falsas_alarmas_verificacion especificidad_verificacion
+                       0.03529412                  0.9647059
+                       0.05882353                  0.9411765
+ K_objetivo_logrado varianza_acumulada
+               TRUE          0.9028326
+               TRUE          0.9028326
+ validacion_ciega_ataques                   interpretacion
+                    FALSE retrospectiva_normal_sin_ataques
+                    FALSE retrospectiva_normal_sin_ataques
+
+  K coseno_medio coseno_minimo coseno_maximo n_componentes
+ 24    0.8109050    0.09307472     0.9966619            24
+ 25    0.8105880    0.07439426     0.9967272            25
+ 29    0.8084407    0.02046941     0.9969629            29
+ 33    0.8248041    0.03065751     0.9970689            33
+ 34    0.8235180    0.01371438     0.9972293            34
+                                                     nota
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+ comparacion_dos_bloques_cronologicos_dentro_de_255_train
+La calificacion es competencia de la evaluacion academica; no se garantiza.

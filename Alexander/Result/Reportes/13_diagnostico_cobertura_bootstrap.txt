@@ -1,0 +1,7 @@
+BATADAL | Paso 13
+Filas calculadas: 75
+filas: TRUE
+cobertura: TRUE
+duplicados: TRUE
+replicas: TRUE
+Faltantes: 

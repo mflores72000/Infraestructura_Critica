@@ -1,0 +1,21 @@
+BATADAL V8 PASO 19: validacion temporal normal secundaria
+Los 200 dias iniciales reestiman bases, medias, escalas y MFPCA.
+Los dias 201-280 calibran; 281-365 verifican falsas alarmas normales.
+No se utilizaron ATT_FLAG, test ni dataset04 para seleccionar modelos.
+No se prueba sensibilidad de ataques ni validacion ciega prospectiva.
+K secundario: 28 ; varianza explicada: 0.902833
+ indicador n_ajuste n_calibracion n_verificacion  K   umbral
+       SPE      200            80             85 28  7.81449
+        T2      200            80             85 28 36.39712
+ indice_orden_umbral alarmas_cal alarmas_verificacion
+                  77           3                    3
+                  77           3                    5
+ tasa_falsas_alarmas_verificacion especificidad_verificacion
+                       0.03529412                  0.9647059
+                       0.05882353                  0.9411765
+ K_objetivo_logrado varianza_acumulada
+               TRUE          0.9028326
+               TRUE          0.9028326
+ validacion_ciega_ataques                   interpretacion
+                    FALSE retrospectiva_normal_sin_ataques
+                    FALSE retrospectiva_normal_sin_ataques

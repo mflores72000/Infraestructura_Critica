@@ -1,0 +1,60 @@
+BATADAL | PASO 12 | SENSIBILIDAD POST-TEST EXPLORATORIA
+Fecha: 2026-11-27 21:38:19.41074
+Se conservaron intactos los archivos de los Pasos 00-11A.
+Variantes disenadas despues de conocer resultados del test: NO VALIDACION CIEGA.
+En MFPCA_V10 se truncaron varianzas funcionales al percentil 10 de training.
+En PCA_SD10 se truncaron SD de caracteristicas al percentil 10 de training.
+En PCA_2DEC se redondearon 28 senales continuas a 2 decimales,
+por igual, en entrenamiento, calibracion y test, ANTES de calcular estadisticos.
+No se ajustaron modelos ni limites usando etiquetas de test.
+Los tres experimentos son sensibilidades motivadas por el examen de test.
+No afirmar superioridad prospectiva ni seleccionar la mejor variante por F1.
+Las 7 variables constantes siguen fuera; 8 binarias quedan como 0/1.
+Resultados = alarmas DIARIAS, sin localizacion de horas o causas.
+
+PARAMETROS:
+ escenario  K varianza_acumulada_pct
+ MFPCA_V10 30               90.16994
+  PCA_SD10 25               90.05678
+  PCA_2DEC 25               90.02355
+ variables_o_caracteristicas piso_10pct          tipo_piso
+                          36 0.02767594 varianza_funcional
+                         121 0.03757152  SD_caracteristica
+                         121         NA           sin_piso
+ fuentes_solo_entrenamiento prueba_post_test_exploratoria
+                       TRUE                          TRUE
+                       TRUE                          TRUE
+                       TRUE                          TRUE
+
+COMPARACION RETROSPECTIVA:
+             metodo TP FP TN FN sensibilidad especificidad
+  MFPCA_ORIGINAL_T2  2  4 59 22   0.08333333     0.9365079
+ MFPCA_ORIGINAL_SPE 21  6 57  3   0.87500000     0.9047619
+             PCA_T2 17 12 51  7   0.70833333     0.8095238
+            PCA_SPE 24 63  0  0   1.00000000     0.0000000
+      MFPCA_V10_SPE 21  5 58  3   0.87500000     0.9206349
+       MFPCA_V10_T2  2  2 61 22   0.08333333     0.9682540
+       PCA_SD10_SPE 20  4 59  4   0.83333333     0.9365079
+        PCA_SD10_T2 15  4 59  9   0.62500000     0.9365079
+       PCA_2DEC_SPE 20  2 61  4   0.83333333     0.9682540
+        PCA_2DEC_T2 15  4 59  9   0.62500000     0.9365079
+ precision        F1   ROC_AUC Average_Precision
+ 0.3333333 0.1333333 0.5304233         0.3451992
+ 0.7777778 0.8235294 0.9140212         0.7915255
+ 0.5862069 0.6415094 0.7777778         0.7736344
+ 0.2758621 0.4324324 0.8756614         0.8568309
+ 0.8076923 0.8400000 0.9113757         0.8409108
+ 0.5000000 0.1428571 0.5648148         0.3960466
+ 0.8333333 0.8333333 0.8994709         0.8992971
+ 0.7894737 0.6976744 0.7962963         0.7770683
+ 0.9090909 0.8695652 0.9060847         0.9012106
+ 0.7894737 0.6976744 0.7883598         0.7767323
+
+P_J280:
+                   diagnostico        valor
+     SD_original_P_J280_minimo 5.416112e-04
+                 piso_SD_10pct 3.757152e-02
+          SD_efectiva_PCA_SD10 3.757152e-02
+     varianza_funcional_P_J280 3.670826e-05
+ piso_varianza_funcional_10pct 2.767594e-02
+   varianza_efectiva_MFPCA_V10 2.767594e-02

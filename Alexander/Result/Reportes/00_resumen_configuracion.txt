@@ -1,0 +1,6 @@
+BATADAL | Configuracion reproducible diaria
+255 entrenamiento + 110 calibracion solo dataset03
+Dataset04 referencia descriptiva; test retrospectivo no ciego
+Una curva/observacion por DIA; 24 horas por senal
+Modelo original de MFPCA sin truncar; variante p10 exploratoria posterior a test
+No se generan alarmas horarias

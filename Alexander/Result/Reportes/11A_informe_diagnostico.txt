@@ -1,0 +1,73 @@
+BATADAL - PASO 11A - DIAGNOSTICO POST-TEST, EXPLORATORIO
+Fecha: 2026-11-27 21:38:18.73957
+No se reentrena la PCA ni se alteran reglas o archivos anteriores.
+Los calculos de SPE reproducen exactamente el Paso 11.
+La etiqueta test solo define grupos descriptivos tras el ajuste.
+La diferencia de resolucion decimal es una explicacion plausible, no una prueba causal unica.
+Umbral SPE fijo: 25.059752
+
+SPE POR GRUPO:
+           grupo dias SPE_minimo SPE_mediana SPE_maximo
+     calibracion  110   5.877323    15.04796   31.08009
+ test_sin_ataque   63  55.767446    67.53552   94.47269
+ test_con_ataque   24  61.833844   172.76876 5859.41680
+ alarma_SPE umbral_SPE
+          4   25.05975
+         63   25.05975
+         24   25.05975
+
+PRECISION DEL CSV P_J280:
+  conjunto decimales cantidad
+ dataset03         6        4
+ dataset03         7       79
+ dataset03         8      807
+ dataset03         9     7871
+      test         2     2089
+
+P_J280 MINIMO:
+ caracteristica media_entrenamiento desviacion_entrenamiento
+ P_J280__minimo            2.974459             0.0005416112
+ mediana_calibracion mediana_test_sin_ataque
+            2.974315                    2.97
+ contribucion_SPE_media_calibracion
+                          0.1468086
+ contribucion_SPE_media_test_sin_ataque
+                               43.58929
+
+PRINCIPALES CONTRIBUCIONES DE DIAS NEGATIVOS:
+     caracteristica promedio_calibracion
+     P_J280__minimo           0.14680862
+      F_PU2__maximo           0.14513208
+   L_T1__desviacion           0.13123498
+       L_T1__minimo           0.05515989
+       L_T5__minimo           0.32238297
+       L_T4__maximo           0.49375974
+     P_J306__maximo           0.36007275
+     P_J317__minimo           0.50271967
+ P_J280__desviacion           0.01015098
+     P_J415__minimo           0.41183087
+ promedio_test_negativo promedio_test_positivo
+             43.5892909              42.120883
+              2.1033242             197.865607
+              1.6118764              10.214904
+              1.1351614               8.016202
+              1.0424584               7.779338
+              0.8356198               0.910069
+              0.7335812               3.249897
+              0.7215411               1.142171
+              0.7023307               1.052092
+              0.5174034               1.942603
+ diferencia_negativo_vs_calibracion
+                         43.4424823
+                          1.9581922
+                          1.4806414
+                          1.0800015
+                          0.7200754
+                          0.3418601
+                          0.3735085
+                          0.2188214
+                          0.6921797
+                          0.1055726
+
+SIGUIENTE ETAPA: variantes de sensibilidad preespecificadas y documentadas.
+No reemplazar los resultados originales del Paso 11 con variantes post-test.

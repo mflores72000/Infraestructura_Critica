@@ -1,0 +1,13 @@
+BATADAL | PASO 07 - PROFUNDIDAD FM (7 TANQUES)
+Fecha de ejecucion: 2026-11-27 21:38:17.484847
+Entradas: matrices representadas Paso 04, referencia Paso 06 y metadatos.
+Referencia FM: solo 255 dias normales; no se reestima por grupo.
+Siete profundidades univariadas funcionales por dia: L_T1 a L_T7.
+Profundidad marginal por tanque: fda.usc::depth.FM (FM1).
+Indicador principal: score_FM_media = 1 - media(FM_tanque).
+Sensibilidad: 1 - minimo(FM_tanque), 1 - mediana(FM_tanque).
+NO equivale a profundidad multivariante conjunta de los tanques.
+No usa ATT_FLAG, etiquetas, ventanas de ataques, umbrales ni alarmas.
+Diagnosticos temporales impresos solamente en datos normales 255/110.
+Siguiente Paso 08: calibrar T2, SPE, FM y score conjunto en 110 dias.
+Cautela: el test ya se consulto historicamente; evaluacion retrospectiva.

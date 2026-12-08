@@ -1,0 +1,110 @@
+BATADAL | PASO 24: EVALUACION DE POSITIVOS CONOCIDOS DATASET04
+Fecha de ejecucion: 2026-11-27 21:38:25.891032
+Las reglas y umbrales de los pasos 08, 11 y 12 se verificaron sin cambios.
+Registros del CSV original: 4177
+Dias completos: 174
+Horas ATT_FLAG=1: 219
+Dias con algun ATT_FLAG=1: 13
+Dias sin ATT_FLAG=1: 161
+ATT_FLAG=-999 es desconocido. Ninguno de los restantes dias se considera
+negativo confirmado. NO calcular FP, TN, especificidad, F1, precision, AUC.
+NO se calibro ni reentreno ningun modelo usando dataset04.
+Las variantes del Paso 12 son exploratorias posteriores al examen de test.
+La deteccion es global por dia y retrospectiva, no una alarma por hora.
+
+                metodo                             estatus
+              MFPCA_T2       principal_original_retro_test
+             MFPCA_SPE       principal_original_retro_test
+              MFPCA_FM       principal_original_retro_test
+ MFPCA_OR_exploratoria       principal_original_retro_test
+      MFPCA_Bonferroni       principal_original_retro_test
+      MFPCA_M_conjunto       principal_original_retro_test
+                PCA_T2      comparador_original_retro_test
+               PCA_SPE      comparador_original_retro_test
+        PCA_M_conjunto      comparador_original_retro_test
+          MFPCA_V10_T2 sensibilidad_exploratoria_post_test
+         MFPCA_V10_SPE sensibilidad_exploratoria_post_test
+           PCA_SD10_T2 sensibilidad_exploratoria_post_test
+          PCA_SD10_SPE sensibilidad_exploratoria_post_test
+           PCA_2DEC_T2 sensibilidad_exploratoria_post_test
+          PCA_2DEC_SPE sensibilidad_exploratoria_post_test
+ n_dias_completos n_dias_positivos_conocidos
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+              174                         13
+ positivos_detectados positivos_sin_alarma
+                   10                    3
+                   13                    0
+                    2                   11
+                   13                    0
+                   11                    2
+                   13                    0
+                   13                    0
+                   13                    0
+                   13                    0
+                   10                    3
+                   13                    0
+                   11                    2
+                   13                    0
+                   13                    0
+                   13                    0
+ porcentaje_deteccion_condicional dias_sin_positivo_conocido
+                         76.92308                        161
+                        100.00000                        161
+                         15.38462                        161
+                        100.00000                        161
+                         84.61538                        161
+                        100.00000                        161
+                        100.00000                        161
+                        100.00000                        161
+                        100.00000                        161
+                         76.92308                        161
+                        100.00000                        161
+                         84.61538                        161
+                        100.00000                        161
+                        100.00000                        161
+                        100.00000                        161
+ alarmas_en_dias_sin_positivo_conocido total_alarmas
+                                    16            26
+                                    27            40
+                                    12            14
+                                    39            52
+                                    12            23
+                                    27            40
+                                    46            59
+                                   161           174
+                                   161           174
+                                    14            24
+                                    23            36
+                                    25            36
+                                    31            44
+                                    30            43
+                                    31            44
+ valida_negativos
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE

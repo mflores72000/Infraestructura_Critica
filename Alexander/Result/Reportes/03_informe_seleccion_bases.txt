@@ -1,0 +1,20 @@
+BATADAL | PASO 03: SELECCION DE BASES CON SOLO ENTRENAMIENTO
+Fecha: 2026-11-27 21:38:14.221031
+Unidad: filas=dias, columnas=24 horas, 255 dias normales.
+CONTINUIDAD: contraste 23:00->00:00 de dias consecutivos del entrenamiento.
+CRITERIO: GCV ajustado por df efectivo, empate 1% -> modelo parsimonioso.
+CONTINUAS: B-splines cubicas penalizadas D2 y Fourier no penalizada si admisible.
+BINARIAS: sin suavizado. CONSTANTES: documentadas, excluidas de MFPCA.
+NO se usaron calibracion, dataset04, test ni etiquetas de ataques.
+RMSE: error de REPRESENTACION de curvas; NO es SPE de MFPCA.
+Los 110 dias de calibracion SOLO se usaran en el paso de umbrales.
+
+CONTEO FINAL POR FAMILIA:
+Bspline = 18
+Constante_excluida_MFPCA = 7
+Escalonada_0_1 = 8
+Fourier = 10
+
+ARCHIVOS: Resultados/Tablas/03_*.csv
+MODELOS: Datos/Procesados/03_modelos_bases_entrenamiento.rds
+SIGUIENTE: Paso 04, aplicar bases congeladas y preparar datos para MFPCA.

@@ -1,0 +1,66 @@
+BATADAL V8 | PASO 20 - CALIBRACION Y DEPENDENCIA
+Se conservan los scores y umbrales de la evaluacion original sin reestimarlos.
+Los grupos 255/110 y 200/80/85 tienen funciones diferentes.
+La calibracion de 110 dias no es verificacion fuera de muestra.
+El bootstrap movil solo estudia variacion de la tasa observada en 85 normales.
+La dependencia serial invalida deducir garantias automaticas de 5% nominal.
+Una regla Bonferroni en el maximo de 110 no garantiza alfa/3 poblacional.
+NINGUNA prueba en este paso usa etiquetas del test ni afirma sensibilidad de ataques.
+
+ indicador  media_255  media_110   diferencia
+        T2 28.8862745 26.2167645 -2.669510037
+       SPE  3.5663579  4.3938239  0.827466033
+        FM  0.5000077  0.4900934 -0.009914319
+         M  0.9630172  1.2105487  0.247531563
+ razon_cal_vs_train mediana_255 mediana_110
+          0.9075855  25.5524074  24.1407658
+          1.2320199   3.3289939   4.2077747
+          0.9801717   0.4966853   0.4899627
+          1.2570375   0.5396755   0.9452430
+                                    conclusion
+ cambio_descriptivo_sin_asumir_estacionariedad
+ cambio_descriptivo_sin_asumir_estacionariedad
+ cambio_descriptivo_sin_asumir_estacionariedad
+ cambio_descriptivo_sin_asumir_estacionariedad
+
+ indicador longitud_bloque replicas dias_normales
+       SPE               3     1000            85
+       SPE               7     1000            85
+       SPE              14     1000            85
+        T2               3     1000            85
+        T2               7     1000            85
+        T2              14     1000            85
+ alarmas_observadas tasa_observada p025_descriptivo
+                  3     0.03529412       0.00000000
+                  3     0.03529412       0.01176471
+                  3     0.03529412       0.01176471
+                  5     0.05882353       0.02352941
+                  5     0.05882353       0.02352941
+                  5     0.05882353       0.02352941
+ p975_descriptivo
+       0.08235294
+       0.07058824
+       0.07058824
+       0.10588235
+       0.10588235
+       0.09411765
+                                       lectura
+ variacion_remuestreo_no_intervalo_de_garantia
+ variacion_remuestreo_no_intervalo_de_garantia
+ variacion_remuestreo_no_intervalo_de_garantia
+ variacion_remuestreo_no_intervalo_de_garantia
+ variacion_remuestreo_no_intervalo_de_garantia
+ variacion_remuestreo_no_intervalo_de_garantia
+
+         grupo n_cal alpha_individual   k k_bonferroni
+ principal_110   110             0.05 106          110
+ secundario_80    80             0.05  77           80
+                         muestreo
+ cola_empirica_de_scores_normales
+ cola_empirica_de_scores_normales
+                                               advertencia
+ resolucion_finita_no_control_exacta_alfa_bajo_dependencia
+ resolucion_finita_no_control_exacta_alfa_bajo_dependencia
+ bonferroni_mayor_que_n
+                  FALSE
+                  FALSE

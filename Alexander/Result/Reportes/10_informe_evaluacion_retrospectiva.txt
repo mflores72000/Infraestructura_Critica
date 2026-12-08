@@ -1,0 +1,29 @@
+BATADAL | PASO 10 | EVALUACION RETROSPECTIVA DIARIA
+Fecha de ejecucion: 2026-11-27 21:38:18.067865
+Unidad de analisis: 1 dia = 24 lecturas por senal; N=87.
+Verdad de referencia: 24 dias positivos / 63 negativos de 7 episodios.
+Entrenamiento 255 dias; calibracion 110 dias; K=29; 36 senales globales.
+Se usaron sin modificacion las alarmas y umbrales guardados en Paso 08.
+Etiquetas de test reconstruidas en Paso 09 (extremos horarios inclusivos).
+TP, FP, TN, FN son DIAS (no horas ni observaciones individuales).
+ROC-AUC: Mann-Whitney con correccion de empates.
+Average Precision: suma de incrementos de sensibilidad x precision,
+agrupando empates; NO equivale a area PR trapezoidal.
+Para OR y Bonferroni, AUC/AP proceden de max(score/umbral),
+un margen CONTINUO DERIVADO SOLO para comparacion exploratoria;
+sus alarmas binarias y su F1 no se han modificado.
+Precision=0 si el metodo no predice ningun positivo (convencion explicita).
+La ausencia de una alarma horaria no se estudia en este articulo.
+Cobertura episodica: al menos un dia etiquetado positivo con alarma;
+la diferencia de indices diarios NO es tiempo de deteccion horario.
+Test historicamente consultado; evaluacion retrospectiva NO CIEGA;
+no es prueba externa prospectiva ni garantia de generalizacion.
+OR exploratoria NO garantiza FPR global de 5%.
+Bonferroni con n_cal=110 usa el maximo de calibracion y es conservadora.
+ACF/Ljung-Box no demuestran independencia de las observaciones.
+El Paso 05 aplica ponderacion original SIN piso P10.
+La sensibilidad de pesos P10 se ejecuta en el Paso 12 como analisis
+EXPLORATORIO post-test; no reemplaza esta evaluacion original.
+Pendiente implementacion comparador PCA convencional de resumenes diarios.
+Las 7 senales constantes de entrenamiento se auditan fuera de MFPCA.
+Este Paso 10 no reajusta modelo, umbrales, pesos, bases o componentes.

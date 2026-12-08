@@ -1,0 +1,36 @@
+BATADAL V8 | PASO 22 - AUDITORIA TEMPORAL
+Se auditaron las marcas textuales originales sin desplazarlas.
+Cada dia de evaluacion utiliza horas 00:00 a 23:00.
+Los episodios documentales se cuentan con extremos horarios inclusivos.
+UTC es una convencion del parser en R, NO una afirmacion de zona del sistema C-Town.
+La zona oficial no se encuentra especificada dentro de los CSV:
+si se necesita una afirmacion geografica, se requiere una fuente externa verificable.
+
+  conjunto                        archivo filas
+ dataset03 BATADAL_training_dataset03.csv  8761
+ dataset04 BATADAL_training_dataset04.csv  4177
+      test       BATADAL_test_dataset.csv  2089
+ fechas_observadas dias_completos dias_incompletos
+               366            365                1
+               175            174                1
+                88             87                1
+ fechahora_duplicada cronologia_no_decreciente primera_marca
+                   0                      TRUE   06/01/14 00
+                   0                      TRUE   04/07/16 00
+                   0                      TRUE   04/01/17 00
+ ultima_marca                              MD5
+  06/01/15 00 3bacac57b74d3f53af75f6c4284aee0f
+  25/12/16 00 c3c8f7b1d1c497980e1b55618d4db6b1
+  01/04/17 00 878bc735b1266378400555ef9350b314
+ DATETIME_incluye_huso_en_texto
+                          FALSE
+                          FALSE
+                          FALSE
+ huso_oficial_documentado_en_CSV          convencion_parseo
+                           FALSE UTC_sin_conversion_horaria
+                           FALSE UTC_sin_conversion_horaria
+                           FALSE UTC_sin_conversion_horaria
+                                               nota
+ El CSV no permite inferir el huso horario oficial.
+ El CSV no permite inferir el huso horario oficial.
+ El CSV no permite inferir el huso horario oficial.

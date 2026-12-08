@@ -1,0 +1,78 @@
+BATADAL - DIAGNOSTICO CIENTIFICO COMPLEMENTARIO | PASO 17
+Fecha:  2026-11-27 21:38:22.838771
+Modelo principal: MFPCA-SPE ponderacion ORIGINAL_SIN_TRUNCAR, K=29.
+Alternativas V10/PCA con ajustes post-test son SOLO exploratorias.
+Comparacion del calendario oficial: intervalos [inicio,fin] INCLUSIVOS,
+de acuerdo con registros horarios y 407 horas de 7 episodios.
+UTC es exclusivamente la convencion computacional para parsear tiempos;
+NO se infiere que el registro de BATADAL tenga zona oficial UTC.
+La calibracion 110/110 NO se presenta como validacion independiente ciega.
+Test (87 dias): RETROSPECTIVO NO CIEGO: no modificar modelo segun sus etiquetas.
+Ni estas pruebas ni el bootstrap prueban generalizacion prospectiva.
+Evaluacion de ataques ciega requiere episodios NUEVOS no consultados.
+Tabla de resolucion/calibracion:
+                  regla dias_alarma n_dias
+           alarma_T2_05           4    110
+          alarma_SPE_05           4    110
+           alarma_FM_05           4    110
+ alarma_OR_exploratoria           8    110
+      alarma_Bonferroni           0    110
+      alarma_M_conjunto           4    110
+ frecuencia_empirica
+          0.03636364
+          0.03636364
+          0.03636364
+          0.07272727
+          0.00000000
+          0.03636364
+Estabilidad por subespacios temporales de entrenamiento:
+  K coseno_medio_angulos_principales
+  3                        0.6983939
+  5                        0.8624199
+ 10                        0.8880057
+ coseno_minimo_angulos_principales         fechas_bloque_1
+                         0.2773437 2014-01-06 a 2014-05-12
+                         0.7059076 2014-01-06 a 2014-05-12
+                         0.5389090 2014-01-06 a 2014-05-12
+         fechas_bloque_2                             lectura
+ 2014-05-13 a 2014-09-17 subespacio_potencialmente_inestable
+ 2014-05-13 a 2014-09-17   estabilidad_relativa_sin_garantia
+ 2014-05-13 a 2014-09-17   estabilidad_relativa_sin_garantia
+Estabilidad ampliada para K vecinos del K=29:
+  K coseno_medio coseno_minimo numero_cosenos
+ 24    0.8109050    0.09307472             24
+ 25    0.8105880    0.07439426             25
+ 29    0.8084407    0.02046941             29
+ 33    0.8248041    0.03065751             33
+ 34    0.8235180    0.01371438             34
+           muestra_1             muestra_2
+ training_dias_1_127 training_dias_128_255
+ training_dias_1_127 training_dias_128_255
+ training_dias_1_127 training_dias_128_255
+ training_dias_1_127 training_dias_128_255
+ training_dias_1_127 training_dias_128_255
+                                    lectura
+ estabilidad_descriptiva_sin_seleccion_test
+ estabilidad_descriptiva_sin_seleccion_test
+ estabilidad_descriptiva_sin_seleccion_test
+ estabilidad_descriptiva_sin_seleccion_test
+ estabilidad_descriptiva_sin_seleccion_test
+Cambios normales entrenamiento vs calibracion (descriptivos):
+ indicador media_train mediana_train  media_cal mediana_cal
+        FM   0.5000077     0.4966853  0.4900934   0.4899627
+         M   0.9630172     0.5396755  1.2105487   0.9452430
+       SPE   3.5663579     3.3289939  4.3938239   4.2077747
+        T2  28.8862745    25.5524074 26.2167645  24.1407658
+ razon_media_cal_vs_train diferencia_mediana_cal_menos_train
+                0.9801717                       -0.006722689
+                1.2570375                        0.405567536
+                1.2320199                        0.878780822
+                0.9075855                       -1.411641610
+                                                        nota
+ diagnostico_normal_descriptivo_no_prueba_intercambiabilidad
+ diagnostico_normal_descriptivo_no_prueba_intercambiabilidad
+ diagnostico_normal_descriptivo_no_prueba_intercambiabilidad
+ diagnostico_normal_descriptivo_no_prueba_intercambiabilidad
+Tabla temporal (ACF y Ljung Box) disponible en Resultados/Tablas/17_dependencia_temporal_interpretada.csv
+El articulo debe conservar ecuaciones editables del Word original.
+PASO 17 FINALIZADO: NO altera Modelos/, scores, etiquetas ni umbrales.

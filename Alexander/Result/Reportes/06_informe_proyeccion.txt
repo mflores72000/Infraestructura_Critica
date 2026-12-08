@@ -1,0 +1,15 @@
+BATADAL | PASO 06 - PROYECCION SIN REAJUSTE
+Fecha de ejecucion: 2026-11-27 21:38:16.834365
+K del Paso 05: 29
+Filas = dias, columnas = 36 senales x 24 horas = 864.
+Sin nuevas bases, medias, pesos ni componentes.
+T2 y SPE calculados sin etiquetas y sin umbrales.
+Error maximo scores entren./Paso05: 0
+Error maximo SPE entren./Paso05: 0
+Diagnosticos de ACF y tendencia: SOLO datos normales de referencia.
+Ponderaciones muy altas o senales binarias raras requieren sensibilidad
+en experimentos posteriores, sin seleccionar parametros con test.
+El valor de la varianza explicada NO es una metrica de deteccion.
+Siguiente: incorporar profundidad FM, evaluar estabilidad de calibracion
+y definir umbrales usando solo los 110 dias normales.
+Test es evaluacion retrospectiva no ciega por exploraciones anteriores.

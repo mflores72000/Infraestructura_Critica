@@ -1,0 +1,5 @@
+Comparacion POST-TEST, fijada antes de ejecutar este modulo, no antes de observar BATADAL test.
+Ambos brazos: 36 x 24, escala funcional original comun, medias propias solo train, K=29, orden 106/110.
+No equipara porcentaje de varianza retenida: K fijo para aislar representacion; PCA cruda usa informacion horaria sin suavizar.
+La PCA sobre las mismas coordenadas suavizadas es algebraicamente equivalente a la MFPCA discreta.
+No seleccionar ganador. Una evaluacion independiente futura es necesaria.

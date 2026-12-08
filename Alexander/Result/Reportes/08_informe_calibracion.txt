@@ -1,0 +1,23 @@
+BATADAL | PASO 08: CALIBRACION DIARIA REPRODUCIBLE
+Fecha ejecucion: 2026-11-27 21:38:17.692136
+Unidad: una alarma por dia, 24 lecturas por curva.
+MFPCA congelada del Paso 05, FM congelada del Paso 07.
+Escalas robustas de M obtenidas SOLO de entrenamiento (255 dias).
+Umbrales calculados SOLO con los 110 dias normales de calibracion.
+alpha = 0.05; alpha Bonferroni = 0.0166666666666667
+k individuales = 106; k Bonferroni = 110; k conjunto = 106.
+Excedencia estricta: score > umbral. Empates no disparan alarma.
+OR exploratoria no controla un nivel global del 5%.
+Bonferroni tiene limite extremo: maximo de 110 dias por estadistico.
+El uso de cuantiles de orden NO garantiza 5% real si hay dependencia
+temporal, desviaciones de distribucion o cambios de regimen.
+Los p valores de Ljung-Box son diagnosticos exploratorios, no prueba
+concluyente de independencia o estacionariedad.
+No se leyeron ATT_FLAG ni ventanas de ataque; no hay etiquetas ni metricas.
+Las reglas se guardaron ANTES de abrir dataset04 y test.
+Test historicamente explorado: futura evaluacion retrospectiva no ciega.
+El modelo principal del Paso 05 usa pesos SIN piso P10.
+El Paso 12 evalua P10 como sensibilidad EXPLORATORIA post-test.
+No modificar estos umbrales ni seleccionar variantes segun test.
+Siguiente: auditar etiquetas diarias oficiales y comparar indicadores
+en test y contra PCA convencional en evaluacion retrospectiva.
