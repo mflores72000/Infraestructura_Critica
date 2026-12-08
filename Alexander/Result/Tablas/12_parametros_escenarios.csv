@@ -1,0 +1,4 @@
+"escenario","K","varianza_acumulada_pct","variables_o_caracteristicas","piso_10pct","tipo_piso","fuentes_solo_entrenamiento","prueba_post_test_exploratoria"
+"MFPCA_V10",30,90.16994,36,0.0276759413804815,"varianza_funcional",TRUE,TRUE
+"PCA_SD10",25,90.05678,121,0.0375715170145671,"SD_caracteristica",TRUE,TRUE
+"PCA_2DEC",25,90.02355,121,NA,"sin_piso",TRUE,TRUE

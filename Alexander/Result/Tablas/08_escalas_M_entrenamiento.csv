@@ -1,0 +1,4 @@
+"indicador","mediana_entrenamiento","escala_entrenamiento","metodo_escala"
+"T2",25.5524073956183,8.33668031353577,"IQR_entrenamiento"
+"SPE",3.32899392755898,1.06417385306476,"IQR_entrenamiento"
+"FM",0.496685340802988,0.0656395891690009,"IQR_entrenamiento"

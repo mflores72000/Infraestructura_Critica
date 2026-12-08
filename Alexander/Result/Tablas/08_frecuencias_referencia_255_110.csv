@@ -1,0 +1,13 @@
+"grupo","regla","dias_alarma","n_dias","frecuencia_empirica"
+"entrenamiento","alarma_T2_05",19,255,0.0745098039215686
+"entrenamiento","alarma_SPE_05",4,255,0.0156862745098039
+"entrenamiento","alarma_FM_05",21,255,0.0823529411764706
+"entrenamiento","alarma_OR_exploratoria",35,255,0.137254901960784
+"entrenamiento","alarma_Bonferroni",6,255,0.0235294117647059
+"entrenamiento","alarma_M_conjunto",9,255,0.0352941176470588
+"calibracion","alarma_T2_05",4,110,0.0363636363636364
+"calibracion","alarma_SPE_05",4,110,0.0363636363636364
+"calibracion","alarma_FM_05",4,110,0.0363636363636364
+"calibracion","alarma_OR_exploratoria",8,110,0.0727272727272727
+"calibracion","alarma_Bonferroni",0,110,0
+"calibracion","alarma_M_conjunto",4,110,0.0363636363636364
