@@ -1,0 +1,3 @@
+"indicador","n_ajuste","n_calibracion","n_verificacion","K","umbral","indice_orden_umbral","alarmas_cal","alarmas_verificacion","tasa_falsas_alarmas_verificacion","especificidad_verificacion","K_objetivo_logrado","varianza_acumulada","validacion_ciega_ataques","interpretacion"
+"SPE",200,80,85,28,7.81448992307656,77,3,3,0.0352941176470588,0.964705882352941,TRUE,0.9028325728403,FALSE,"retrospectiva_normal_sin_ataques"
+"T2",200,80,85,28,36.397121073971,77,3,5,0.0588235294117647,0.941176470588235,TRUE,0.9028325728403,FALSE,"retrospectiva_normal_sin_ataques"

@@ -1,0 +1,3 @@
+"grupo","n_cal","alpha_individual","k","k_bonferroni","muestreo","advertencia","bonferroni_mayor_que_n"
+"principal_110",110,0.05,106,110,"cola_empirica_de_scores_normales","resolucion_finita_no_control_exacta_alfa_bajo_dependencia",FALSE
+"secundario_80",80,0.05,77,80,"cola_empirica_de_scores_normales","resolucion_finita_no_control_exacta_alfa_bajo_dependencia",FALSE

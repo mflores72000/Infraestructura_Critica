@@ -1,0 +1,3 @@
+"longitud_bloque","n_dias","replicas","umbral_original","mediana_boot","limite_inf_descriptivo","limite_sup_descriptivo","desviacion_boot","amplitud_relativa_pct","tipo_intervalo"
+7,110,2000,6.65802464294701,6.62535386428555,5.90589538883543,7.64859035451715,0.553398557168143,26.1743543939537,"percentiles_descriptivos_sin_cobertura_garantizada"
+14,110,2000,6.65802464294701,6.65802464294701,5.90589538883543,7.64859035451715,0.501385047140457,26.1743543939537,"percentiles_descriptivos_sin_cobertura_garantizada"

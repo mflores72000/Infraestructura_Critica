@@ -1,0 +1,7 @@
+"indicador","longitud_bloque","replicas","dias_normales","alarmas_observadas","tasa_observada","p025_descriptivo","p975_descriptivo","lectura"
+"SPE",3,1000,85,3,0.0352941176470588,0,0.0823529411764706,"variacion_remuestreo_no_intervalo_de_garantia"
+"SPE",7,1000,85,3,0.0352941176470588,0.0117647058823529,0.0705882352941176,"variacion_remuestreo_no_intervalo_de_garantia"
+"SPE",14,1000,85,3,0.0352941176470588,0.0117647058823529,0.0705882352941176,"variacion_remuestreo_no_intervalo_de_garantia"
+"T2",3,1000,85,5,0.0588235294117647,0.0235294117647059,0.105882352941176,"variacion_remuestreo_no_intervalo_de_garantia"
+"T2",7,1000,85,5,0.0588235294117647,0.0235294117647059,0.105882352941176,"variacion_remuestreo_no_intervalo_de_garantia"
+"T2",14,1000,85,5,0.0588235294117647,0.0235294117647059,0.0941176470588235,"variacion_remuestreo_no_intervalo_de_garantia"

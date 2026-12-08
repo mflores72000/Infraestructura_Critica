@@ -1,0 +1,5 @@
+"indicador","media_train","mediana_train","media_cal","mediana_cal","razon_media_cal_vs_train","diferencia_mediana_cal_menos_train","nota"
+"FM",0.50000768935025,0.496685340802988,0.490093370681606,0.489962651727358,0.980171667596697,-0.00672268907563001,"diagnostico_normal_descriptivo_no_prueba_intercambiabilidad"
+"M",0.963017185977714,0.53967546056678,1.21054874912303,0.945242996625768,1.25703753447973,0.405567536058988,"diagnostico_normal_descriptivo_no_prueba_intercambiabilidad"
+"SPE",3.56635790697902,3.32899392755898,4.39382393966159,4.2077747493046,1.23201990777855,0.87878082174562,"diagnostico_normal_descriptivo_no_prueba_intercambiabilidad"
+"T2",28.8862745098039,25.5524073956183,26.21676447303,24.1407657859314,0.907585520041088,-1.4116416096869,"diagnostico_normal_descriptivo_no_prueba_intercambiabilidad"

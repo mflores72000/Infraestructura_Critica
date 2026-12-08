@@ -1,0 +1,3 @@
+"modelo","n_entrenamiento","n_calibracion","K","varianza_acumulada","unidades_de_entrada","observacion"
+"MFPCA_original",255,110,29,0.900544480940546,"36 senales x 24 horas (ponderadas)","Sin truncar pesos: original Paso 05"
+"PCA_convencional",255,110,25,0.901201024658701,"121 caracteristicas diarias estandarizadas","Version convencional original Paso 11"

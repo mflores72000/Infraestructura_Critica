@@ -1,0 +1,4 @@
+"conjunto","filas_csv","columnas_csv","senales","fechas_ilegibles","fechas_duplicadas","dias_observados","dias_con_24_horas","dias_completos_sin_na","dias_incompletos_o_con_na","celdas_no_convertibles","variables_constantes_archivo","variables_binarias_archivo","incluye_ATT_FLAG","md5"
+"dataset03",8761,45,43,0,0,366,365,365,1,0,7,15,TRUE,"3bacac57b74d3f53af75f6c4284aee0f"
+"dataset04",4177,45,43,0,0,175,174,174,1,0,7,15,TRUE,"c3c8f7b1d1c497980e1b55618d4db6b1"
+"test",2089,44,43,0,0,88,87,87,1,0,6,15,FALSE,"878bc735b1266378400555ef9350b314"

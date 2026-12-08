@@ -1,0 +1,7 @@
+"metodo","TP","FP","TN","FN","coincide_tabla"
+"T2",2,4,59,22,TRUE
+"SPE",21,6,57,3,TRUE
+"FM",2,8,55,22,TRUE
+"OR_exploratoria",21,14,49,3,TRUE
+"Bonferroni",8,1,62,16,TRUE
+"M_conjunto",21,6,57,3,TRUE

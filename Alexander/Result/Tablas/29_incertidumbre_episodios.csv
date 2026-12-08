@@ -1,0 +1,4 @@
+"metrica","estimacion","p025","p975","replicas","n_episodios"
+"sensibilidad_dias",0.875,0.695652173913043,1,4000,7
+"sensibilidad_macro",0.869047619047619,0.678571428571429,1,4000,7
+"cobertura_episodios",1,1,1,4000,7

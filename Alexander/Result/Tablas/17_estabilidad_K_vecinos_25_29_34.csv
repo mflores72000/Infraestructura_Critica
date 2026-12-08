@@ -1,0 +1,6 @@
+"K","coseno_medio","coseno_minimo","numero_cosenos","muestra_1","muestra_2","lectura"
+24,0.810904962638613,0.0930747219988712,24,"training_dias_1_127","training_dias_128_255","estabilidad_descriptiva_sin_seleccion_test"
+25,0.810587999858552,0.0743942553219014,25,"training_dias_1_127","training_dias_128_255","estabilidad_descriptiva_sin_seleccion_test"
+29,0.808440654377867,0.0204694101143848,29,"training_dias_1_127","training_dias_128_255","estabilidad_descriptiva_sin_seleccion_test"
+33,0.824804091160006,0.0306575148710014,33,"training_dias_1_127","training_dias_128_255","estabilidad_descriptiva_sin_seleccion_test"
+34,0.823517990424429,0.0137143784444648,34,"training_dias_1_127","training_dias_128_255","estabilidad_descriptiva_sin_seleccion_test"

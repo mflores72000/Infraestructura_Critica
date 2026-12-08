@@ -1,0 +1,5 @@
+"brazo","estadistico","K","coordenadas","umbral","alarmas_cal","n_cal","TP","FP","TN","FN","sensibilidad","especificidad","precision","F1","ROC_AUC","Average_Precision","interpretacion"
+"funcional_original","SPE",29,864,6.65802464294701,4,110,21,6,57,3,0.875,0.904761904761905,0.777777777777778,0.823529411764706,0.914021164021164,0.791525531078592,"comparacion_retrospectiva_post_test_no_confirmatoria"
+"funcional_original","T2",29,864,39.7238909053205,4,110,2,4,59,22,0.0833333333333333,0.936507936507937,0.333333333333333,0.133333333333333,0.53042328042328,0.345199245795293,"comparacion_retrospectiva_post_test_no_confirmatoria"
+"PCA_cruda_24h_controlada","SPE",29,864,41.5345724908385,4,110,10,3,60,14,0.416666666666667,0.952380952380952,0.769230769230769,0.540540540540541,0.792328042328042,0.611778501949415,"comparacion_retrospectiva_post_test_no_confirmatoria"
+"PCA_cruda_24h_controlada","T2",29,864,34.1144735919643,4,110,0,4,59,24,0,0.936507936507937,0,0,0.486111111111111,0.265163009386821,"comparacion_retrospectiva_post_test_no_confirmatoria"

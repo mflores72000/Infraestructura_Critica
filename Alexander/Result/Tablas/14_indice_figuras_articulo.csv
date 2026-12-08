@@ -1,0 +1,13 @@
+"orden","archivo","interpretacion","existe"
+1,"03_L_T1_curva_y_reconstruccion_entrenamiento.png","Calidad descriptiva de la representacion L_T1 en entrenamiento",TRUE
+2,"03_familias_seleccionadas.png","Distribucion de familias de representacion de 43 senales",TRUE
+3,"05_MFPCA_varianza_acumulada.png","Varianza acumulada de la MFPCA y K seleccionado",TRUE
+4,"14_MFPCA_cargas_ponderadas_CP01.png","Cargas de CP1 en el espacio ponderado; no localizacion causal",TRUE
+5,"14_MFPCA_cargas_ponderadas_CP02.png","Cargas de CP2 en el espacio ponderado; no localizacion causal",TRUE
+6,"07_curvas_L_T1_central_periferica_entrenamiento.png","Curvas del tanque L_T1, solo referencia normal",TRUE
+7,"08_calibracion_SPE_umbral.png","Calibracion de SPE con 110 dias normales y limite fijo",TRUE
+8,"10_Serie_SPE_test.png","SPE diario en test: evaluacion retrospectiva no ciega",TRUE
+9,"10_ROC_test.png","Comparacion ROC exploratoria de metodos del Paso 10",TRUE
+10,"10_Precision_Recall_test.png","Precision-recall retrospectiva de metodos del Paso 10",TRUE
+11,"11_ROC_SPE_funcional_vs_convencional.png","ROC original MFPCA-SPE contra PCA-SPE",TRUE
+12,"13_bootstrap_pareado_F1_bloques_7_dias.png","Diferencias pareadas bootstrap exploratorias de F1, bloques 7 dias",TRUE

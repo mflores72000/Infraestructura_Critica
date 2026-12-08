@@ -1,0 +1,16 @@
+"metodo","estatus","n_dias_completos","n_dias_positivos_conocidos","positivos_detectados","positivos_sin_alarma","porcentaje_deteccion_condicional","dias_sin_positivo_conocido","alarmas_en_dias_sin_positivo_conocido","total_alarmas","valida_negativos"
+"MFPCA_T2","principal_original_retro_test",174,13,10,3,76.9230769230769,161,16,26,FALSE
+"MFPCA_SPE","principal_original_retro_test",174,13,13,0,100,161,27,40,FALSE
+"MFPCA_FM","principal_original_retro_test",174,13,2,11,15.3846153846154,161,12,14,FALSE
+"MFPCA_OR_exploratoria","principal_original_retro_test",174,13,13,0,100,161,39,52,FALSE
+"MFPCA_Bonferroni","principal_original_retro_test",174,13,11,2,84.6153846153846,161,12,23,FALSE
+"MFPCA_M_conjunto","principal_original_retro_test",174,13,13,0,100,161,27,40,FALSE
+"PCA_T2","comparador_original_retro_test",174,13,13,0,100,161,46,59,FALSE
+"PCA_SPE","comparador_original_retro_test",174,13,13,0,100,161,161,174,FALSE
+"PCA_M_conjunto","comparador_original_retro_test",174,13,13,0,100,161,161,174,FALSE
+"MFPCA_V10_T2","sensibilidad_exploratoria_post_test",174,13,10,3,76.9230769230769,161,14,24,FALSE
+"MFPCA_V10_SPE","sensibilidad_exploratoria_post_test",174,13,13,0,100,161,23,36,FALSE
+"PCA_SD10_T2","sensibilidad_exploratoria_post_test",174,13,11,2,84.6153846153846,161,25,36,FALSE
+"PCA_SD10_SPE","sensibilidad_exploratoria_post_test",174,13,13,0,100,161,31,44,FALSE
+"PCA_2DEC_T2","sensibilidad_exploratoria_post_test",174,13,13,0,100,161,30,43,FALSE
+"PCA_2DEC_SPE","sensibilidad_exploratoria_post_test",174,13,13,0,100,161,31,44,FALSE

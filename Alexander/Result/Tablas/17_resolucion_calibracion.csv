@@ -1,0 +1,7 @@
+"grupo","regla","dias_alarma","n_dias","frecuencia_empirica","uso_para_umbral","valida_alfa_nominal_bajo_dependencia","es_validacion_ciega_independiente"
+"calibracion","alarma_T2_05",4,110,0.0363636363636364,TRUE,FALSE,FALSE
+"calibracion","alarma_SPE_05",4,110,0.0363636363636364,TRUE,FALSE,FALSE
+"calibracion","alarma_FM_05",4,110,0.0363636363636364,TRUE,FALSE,FALSE
+"calibracion","alarma_OR_exploratoria",8,110,0.0727272727272727,TRUE,FALSE,FALSE
+"calibracion","alarma_Bonferroni",0,110,0,TRUE,FALSE,FALSE
+"calibracion","alarma_M_conjunto",4,110,0.0363636363636364,TRUE,FALSE,FALSE
